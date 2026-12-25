@@ -1,0 +1,22 @@
+﻿matagent,label,dge4_2014,dge4_2024,fat_2014,fat_2024,dge4_change_pp,fat_change_pp,fat_minus_dge4_2014_pp,fat_minus_dge4_2024_pp
+MAT_0100,"Buildings, structures, surfaces - at ground level (indoor or outdoor, fixed or m",0.236903,0.264357,0.125,0.16,2.45,2.09,-9.23,-9.27
+MAT_0200,"Buildings, structures, surfaces - above ground level (indoor or outdoor) - not s",0.070488,0.077487,0.0375,0.051282,0.22,1.34,-2.44,-1.35
+MAT_0300,"Buildings, structures, surfaces - below ground level (indoor or outdoor) - not s",0.005322,0.00572,0.0125,0.0,0.02,-1.07,0.84,-0.27
+MAT_0400,"Systems for the supply and distribution of materials, pipe networks - not specif",0.005631,0.006094,0.0,0.0,-0.02,0.0,-0.41,-0.39
+MAT_0500,"Motors, systems for energy transmission and storage - not specified",0.005699,0.006148,0.022727,0.034188,-0.04,0.0,1.8,2.42
+MAT_0600,"Hand tools, not powered - not specified",0.066525,0.06517,0.0,0.0,0.06,0.0,-5.94,-6.09
+MAT_0700,"Hand-held or hand-guided tools, mechanical - not specified",0.030929,0.026357,0.0,0.0,-0.26,0.0,-2.71,-2.36
+MAT_0800,Hand tools - without specification of power source - not specified,0.007876,0.007821,0.0,0.0,0.0,0.0,-0.78,-0.75
+MAT_0900,Machines and equipment - portable or mobile - not specified,0.011298,0.00975,0.059829,0.058824,0.02,0.0,4.85,4.65
+MAT_1000,Machines and equipment - fixed - not specified,0.066013,0.05809,0.025641,0.017094,-0.37,0.0,-3.17,-3.69
+MAT_1100,"Conveying, transport and storage systems - not specified",0.076761,0.084144,0.038462,0.057692,0.78,0.45,-2.19,-2.88
+MAT_1200,Land vehicles - not specified,0.061953,0.054627,0.285714,0.230769,-0.34,-4.51,21.63,16.97
+MAT_1300,Other transport vehicles - not specified,0.004439,0.003719,0.022727,0.0,-0.02,0.0,1.31,0.0
+MAT_1400,"Materials, objects, products, machine components, debris, dust - not specified",0.21005,0.170016,0.078603,0.087379,-2.18,0.0,-12.07,-9.8
+MAT_1500,"Chemical, explosive, radioactive, biological substances - not specified",0.015105,0.016216,0.04,0.019231,-0.06,-1.28,2.7,-0.09
+MAT_1600,Safety devices and equipment - not specified,0.0022,0.002462,0.0,0.0,0.01,0.0,-0.19,-0.23
+MAT_1700,"Office equipment, personal equipment, sports equipment, weapons, domestic applia",0.027707,0.025542,0.0,0.0,0.23,0.0,-2.69,-2.5
+MAT_1800,Living organisms and human-beings - not specified,0.051419,0.050721,0.051282,0.058824,-0.63,0.0,-1.32,0.56
+MAT_1900,Bulk waste - not specified,0.002684,0.002338,0.0,0.0,-0.01,0.0,-0.24,-0.23
+MAT_2000,Physical phenomena and natural elements - not specified,0.004582,0.003497,0.008547,0.025641,-0.09,0.0,-0.07,1.31
+MAT_9900,Other material agents not listed in this classification,0.00915,0.00245,0.0,0.0,-0.02,0.0,-0.12,-0.02

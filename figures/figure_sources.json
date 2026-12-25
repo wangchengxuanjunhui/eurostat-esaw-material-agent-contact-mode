@@ -1,0 +1,51 @@
+{
+ "stage": "阶段3-Eurostat接触方式材料因子",
+ "manuscript": "Manuscript_zh_v1_安全与环境学报.md",
+ "created": "2026-12-26",
+ "script": "_src/round013_material_agent/stage3/make_figures_zh_v1.py",
+ "journal_spec": {
+  "width_cm": 16.0,
+  "font": "SimSun",
+  "font_size_pt": 7.5,
+  "dpi_png": 600,
+  "dpi_tif": 600
+ },
+ "data_sources": [
+  "阶段2-Eurostat接触方式材料因子/results_stage2.json",
+  "阶段2-Eurostat接触方式材料因子/matagent_panel.csv"
+ ],
+ "figures": [
+  {
+   "id": "图1",
+   "file_png": "Figure1_completeness.png",
+   "file_tif": "Figure1_completeness.tif",
+   "source_csv": "Figure1_source.csv",
+   "panels": "上下两栏：A 2014年（31国）；B 2024年（30国，UK缺失）；国家横轴按2024年D_GE4完整度排序，纵轴分解完整度，D_GE4圆点与FAT三角分列两侧，横虚线0.90门槛，零值国空心菱形记0",
+   "values_from": "matagent_panel.csv 2014 与 2024 年各国两严重度 total/sum21/completeness/valid/zero_report；样本流与 results_stage2.json sample_flow 一致"
+  },
+  {
+   "id": "图2",
+   "file_png": "Figure2_2024_composition.png",
+   "file_tif": "Figure2_2024_composition.tif",
+   "source_csv": "Figure2_source.csv",
+   "panels": "A 2024年D_GE4主样本（n=13）21类中位份额与四分位距；B 2024年FAT主样本（n=10）21类中位份额与四分位距",
+   "values_from": "results_stage2.json composition.2024.D_GE4.main.categories 与 composition.2024.FAT.main.categories，与表2逐格一致"
+  },
+  {
+   "id": "图3",
+   "file_png": "Figure3_paired_difference.png",
+   "file_tif": "Figure3_paired_difference.tif",
+   "source_csv": "Figure3_source.csv",
+   "panels": "A 2024年主配对（n=8）；B 2014年主配对（n=11）；点为中位差，误差线为bootstrap 95%区间，实心表示BH q<0.05",
+   "values_from": "results_stage2.json paired_fat_minus_ge4.2024.main 与 2014.main，与表3逐格一致"
+  },
+  {
+   "id": "图S1",
+   "file_png": "FigureS1_sensitivity.png",
+   "file_tif": "FigureS1_sensitivity.tif",
+   "source_csv": "FigureS1_source.csv",
+   "panels": "A 2024年完整度门槛0.80至0.95与全部valid下关键类别中位份额；B 2024年FAT计数门槛0至50下配对中位差与配对数",
+   "values_from": "results_stage2.json sensitivity.completeness_thresholds 与 sensitivity.fat_count_thresholds"
+  }
+ ]
+}
