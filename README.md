@@ -2,6 +2,7 @@
 
 Composition and severity gradient of material agents of contact mode in European occupational accidents, based on the Eurostat ESAW table hsw_ph3_09 (DOI: 10.2908/HSW_PH3_09), cross-sections 2014 and 2024.
 
+- Repository: https://github.com/wangchengxuanjunhui/eurostat-esaw-material-agent-contact-mode
 - Author: Chengxuan Wang, School of Safety Engineering, China University of Mining and Technology, Xuzhou 221116, Jiangsu, China (ORCID 0009-0002-9609-2968).
 - Current target journal: International Archives of Occupational and Environmental Health (IAOEH), Springer, Original Article.
 - Current manuscript: `manuscript/Manuscript_en_v4_IAOEH.md` (English, 2026-12-27).
