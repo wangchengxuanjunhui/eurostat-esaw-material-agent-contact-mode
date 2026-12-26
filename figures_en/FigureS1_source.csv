@@ -1,0 +1,51 @@
+﻿panel,year,threshold,severity,n_countries,matagent,label_en,median_pct,n_fat,n_pairs,paired_median_pp
+A,2024,0.8,D_GE4,18,MAT_0100,Buildings and surfaces at ground level,28.33,,,
+A,2024,0.8,D_GE4,18,MAT_1400,"Materials, objects, products, machine components, debris and dust",17.0,,,
+A,2024,0.8,D_GE4,18,MAT_1100,"Conveying, transport and storage systems",8.34,,,
+A,2024,0.8,D_GE4,18,MAT_0200,Buildings and surfaces above ground level,7.81,,,
+A,2024,0.8,FAT,11,MAT_1200,Land vehicles,23.08,,,
+A,2024,0.8,FAT,11,MAT_0100,Buildings and surfaces at ground level,16.0,,,
+A,2024,0.8,FAT,11,MAT_1400,"Materials, objects, products, machine components, debris and dust",10.0,,,
+A,2024,0.8,FAT,11,MAT_0900,Portable or mobile machines and equipment,3.75,,,
+A,2024,0.85,D_GE4,15,MAT_0100,Buildings and surfaces at ground level,28.0,,,
+A,2024,0.85,D_GE4,15,MAT_1400,"Materials, objects, products, machine components, debris and dust",17.02,,,
+A,2024,0.85,D_GE4,15,MAT_1100,"Conveying, transport and storage systems",8.38,,,
+A,2024,0.85,D_GE4,15,MAT_0200,Buildings and surfaces above ground level,8.37,,,
+A,2024,0.85,FAT,10,MAT_1200,Land vehicles,23.08,,,
+A,2024,0.85,FAT,10,MAT_0100,Buildings and surfaces at ground level,15.25,,,
+A,2024,0.85,FAT,10,MAT_1400,"Materials, objects, products, machine components, debris and dust",9.37,,,
+A,2024,0.85,FAT,10,MAT_0900,Portable or mobile machines and equipment,3.8,,,
+A,2024,0.9,D_GE4,13,MAT_0100,Buildings and surfaces at ground level,28.0,,,
+A,2024,0.9,D_GE4,13,MAT_1400,"Materials, objects, products, machine components, debris and dust",17.8,,,
+A,2024,0.9,D_GE4,13,MAT_1100,"Conveying, transport and storage systems",8.38,,,
+A,2024,0.9,D_GE4,13,MAT_0200,Buildings and surfaces above ground level,8.42,,,
+A,2024,0.9,FAT,10,MAT_1200,Land vehicles,23.08,,,
+A,2024,0.9,FAT,10,MAT_0100,Buildings and surfaces at ground level,15.25,,,
+A,2024,0.9,FAT,10,MAT_1400,"Materials, objects, products, machine components, debris and dust",9.37,,,
+A,2024,0.9,FAT,10,MAT_0900,Portable or mobile machines and equipment,3.8,,,
+A,2024,0.95,D_GE4,8,MAT_0100,Buildings and surfaces at ground level,28.33,,,
+A,2024,0.95,D_GE4,8,MAT_1400,"Materials, objects, products, machine components, debris and dust",16.55,,,
+A,2024,0.95,D_GE4,8,MAT_1100,"Conveying, transport and storage systems",8.41,,,
+A,2024,0.95,D_GE4,8,MAT_0200,Buildings and surfaces above ground level,8.07,,,
+A,2024,0.95,FAT,8,MAT_1200,Land vehicles,23.08,,,
+A,2024,0.95,FAT,8,MAT_0100,Buildings and surfaces at ground level,15.25,,,
+A,2024,0.95,FAT,8,MAT_1400,"Materials, objects, products, machine components, debris and dust",8.22,,,
+A,2024,0.95,FAT,8,MAT_0900,Portable or mobile machines and equipment,5.28,,,
+A,2024,all_valid,D_GE4,22,MAT_0100,Buildings and surfaces at ground level,26.44,,,
+A,2024,all_valid,D_GE4,22,MAT_1400,"Materials, objects, products, machine components, debris and dust",17.0,,,
+A,2024,all_valid,D_GE4,22,MAT_1100,"Conveying, transport and storage systems",8.41,,,
+A,2024,all_valid,D_GE4,22,MAT_0200,Buildings and surfaces above ground level,7.75,,,
+A,2024,all_valid,FAT,17,MAT_1200,Land vehicles,23.08,,,
+A,2024,all_valid,FAT,17,MAT_0100,Buildings and surfaces at ground level,16.0,,,
+A,2024,all_valid,FAT,17,MAT_1400,"Materials, objects, products, machine components, debris and dust",8.74,,,
+A,2024,all_valid,FAT,17,MAT_0900,Portable or mobile machines and equipment,3.85,,,
+B,2024,0,paired,,MAT_1200,Land vehicles,,13,11,16.97
+B,2024,0,paired,,MAT_0100,Buildings and surfaces at ground level,,13,11,-11.2
+B,2024,10,paired,,MAT_1200,Land vehicles,,12,10,17.71
+B,2024,10,paired,,MAT_0100,Buildings and surfaces at ground level,,12,10,-11.8
+B,2024,20,paired,,MAT_1200,Land vehicles,,10,8,15.98
+B,2024,20,paired,,MAT_0100,Buildings and surfaces at ground level,,10,8,-12.17
+B,2024,30,paired,,MAT_1200,Land vehicles,,9,7,15.0
+B,2024,30,paired,,MAT_0100,Buildings and surfaces at ground level,,9,7,-15.07
+B,2024,50,paired,,MAT_1200,Land vehicles,,9,7,15.0
+B,2024,50,paired,,MAT_0100,Buildings and surfaces at ground level,,9,7,-15.07

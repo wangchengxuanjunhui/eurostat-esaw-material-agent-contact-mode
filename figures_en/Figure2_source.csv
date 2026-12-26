@@ -1,0 +1,43 @@
+﻿year,severity,n,matagent,label_en,median_pct,q1_pct,q3_pct,median_rank
+2024,D_GE4,13,MAT_0100,Buildings and surfaces at ground level,28.0,21.16,28.89,1
+2024,D_GE4,13,MAT_0200,Buildings and surfaces above ground level,8.42,7.64,8.7,3
+2024,D_GE4,13,MAT_0300,Buildings and surfaces below ground level,0.58,0.48,1.08,14
+2024,D_GE4,13,MAT_0400,Supply and distribution systems for materials,0.57,0.4,0.76,16
+2024,D_GE4,13,MAT_0500,Motors and energy transmission and storage systems,0.6,0.3,0.72,13
+2024,D_GE4,13,MAT_0600,Non-powered hand tools,6.55,4.6,7.9,5
+2024,D_GE4,13,MAT_0700,Hand-held or hand-guided mechanical tools,2.76,2.22,3.16,10
+2024,D_GE4,13,MAT_0800,"Hand tools, power source unspecified",0.58,0.33,1.02,15
+2024,D_GE4,13,MAT_0900,Portable or mobile machines and equipment,1.06,0.77,2.27,12
+2024,D_GE4,13,MAT_1000,Fixed machines and equipment,6.0,4.19,7.27,6
+2024,D_GE4,13,MAT_1100,"Conveying, transport and storage systems",8.38,6.84,9.26,4
+2024,D_GE4,13,MAT_1200,Land vehicles,5.12,2.98,7.09,8
+2024,D_GE4,13,MAT_1300,Other transport vehicles,0.47,0.31,0.54,17
+2024,D_GE4,13,MAT_1400,"Materials, objects, products, machine components, debris and dust",17.8,15.89,20.66,2
+2024,D_GE4,13,MAT_1500,"Chemical, explosive, radioactive and biological substances",1.77,1.46,1.95,11
+2024,D_GE4,13,MAT_1600,Safety devices and equipment,0.23,0.12,0.31,21
+2024,D_GE4,13,MAT_1700,"Office, personal and sports equipment, weapons and appliances",3.09,2.22,3.52,9
+2024,D_GE4,13,MAT_1800,Living organisms and human beings,5.27,4.24,6.08,7
+2024,D_GE4,13,MAT_1900,Bulk waste,0.24,0.15,0.47,20
+2024,D_GE4,13,MAT_2000,Physical phenomena and natural elements,0.36,0.25,1.28,19
+2024,D_GE4,13,MAT_9900,Other material agents,0.46,0.04,1.39,18
+2024,FAT,10,MAT_0100,Buildings and surfaces at ground level,15.25,13.3,26.7,2
+2024,FAT,10,MAT_0200,Buildings and surfaces above ground level,4.77,1.76,9.55,6
+2024,FAT,10,MAT_0300,Buildings and surfaces below ground level,1.59,0.0,3.04,13
+2024,FAT,10,MAT_0400,Supply and distribution systems for materials,0.38,0.0,1.15,14
+2024,FAT,10,MAT_0500,Motors and energy transmission and storage systems,3.63,1.1,4.85,9
+2024,FAT,10,MAT_0600,Non-powered hand tools,0.25,0.0,1.14,15
+2024,FAT,10,MAT_0700,Hand-held or hand-guided mechanical tools,0.0,0.0,0.38,16
+2024,FAT,10,MAT_0800,"Hand tools, power source unspecified",0.0,0.0,0.0,17
+2024,FAT,10,MAT_0900,Portable or mobile machines and equipment,3.8,3.15,7.15,8
+2024,FAT,10,MAT_1000,Fixed machines and equipment,3.2,1.72,5.1,11
+2024,FAT,10,MAT_1100,"Conveying, transport and storage systems",5.64,1.28,6.14,5
+2024,FAT,10,MAT_1200,Land vehicles,23.08,18.68,25.7,1
+2024,FAT,10,MAT_1300,Other transport vehicles,1.64,0.88,3.01,12
+2024,FAT,10,MAT_1400,"Materials, objects, products, machine components, debris and dust",9.37,6.61,12.9,3
+2024,FAT,10,MAT_1500,"Chemical, explosive, radioactive and biological substances",3.46,2.07,5.88,10
+2024,FAT,10,MAT_1600,Safety devices and equipment,0.0,0.0,0.0,18
+2024,FAT,10,MAT_1700,"Office, personal and sports equipment, weapons and appliances",0.0,0.0,0.48,19
+2024,FAT,10,MAT_1800,Living organisms and human beings,6.3,4.13,6.7,4
+2024,FAT,10,MAT_1900,Bulk waste,0.0,0.0,0.0,20
+2024,FAT,10,MAT_2000,Physical phenomena and natural elements,3.86,2.72,5.95,7
+2024,FAT,10,MAT_9900,Other material agents,0.0,0.0,0.0,21
